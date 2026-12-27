@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (region North, month 2026-03)","sales 57,480.00; margin 18,981.36; margin% 33.0%; orders 32","sales 57,480.00; margin 18,981.36; margin% 33.0%; orders 32",PASS,evidence/screen3.png
+T02,Missing or empty input (month 2026-06),All KPIs 0 and no-data message,sales 0.00; margin 0.00; margin% 0.0%; orders 0; message: No data for this selection. Change a filter or reset to All.,PASS,evidence/screen4.png
+T03,"Constraint violation (invalid dates, missing prices)",Bad rows excluded from totals,10 invalid-date and 7 missing-price rows excluded; 483 rows used,PASS,Notes sheet in workbook
+T04,Reset filters to All,"sales 699,180.00; margin 244,662.88; margin% 35.0%; orders 444","sales 699,180.00; margin 244,662.88; margin% 35.0%; orders 444",PASS,"evidence/screen1.png, screen5.png"
